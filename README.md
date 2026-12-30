@@ -17,11 +17,11 @@
 | 站点 | 注册链接 |
 | --- | --- |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（需要进群组签到领额度，模型：6.3a、6.1s） |
+| AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度，模型：gpt全家桶） |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=ASUWS4AS6LTK) |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) |
-| AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3) |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) |
