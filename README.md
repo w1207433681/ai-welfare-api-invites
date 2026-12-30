@@ -1,6 +1,6 @@
 # 公益站 API 导航
 
-基本上都有注册奖励和每日签到等免费额度。
+基本上都有注册奖励和每日签到、免费模型等免费额度。
 
 **更新日期：2026年12月30日**
 
@@ -10,11 +10,15 @@
 >
 > 不强制走我的邀请链接，但其中有一部分站点通过邀请链接注册会提供额外额度。
 
+## 我的 TG 群组
+
+[@gongyizhan1](https://t.me/gongyizhan1)
+
 ## 注册入口
 
 | 站点 | 注册链接 |
 | --- | --- |
-| KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组 @gongyizhan1](https://t.me/+3Nwwq54aE083N2Y5) |
+| KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5) |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=ASUWS4AS6LTK) |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) |
