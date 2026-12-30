@@ -17,7 +17,6 @@
 | 站点 | 注册链接 |
 | --- | --- |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（需要进群组签到领额度，模型：6.3a、6.1s） |
-| Duduplus | [点击注册](https://duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组每日签到领额度） |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=ASUWS4AS6LTK) |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) |
