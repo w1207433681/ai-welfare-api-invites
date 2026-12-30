@@ -1,4 +1,6 @@
-# 公益 API 邀请导航
+# 公益站 API 导航
+
+基本上都有注册奖励和每日签到等免费额度。
 
 **更新日期：2026年12月30日**
 
@@ -21,7 +23,7 @@
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3) |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) |
-| API 福利站（Apixu） | 暂无注册链接 |
+| API 福利站（Apixu） | [点击注册](https://apixu.online/home) |
 | Hollow API | [点击注册](https://hollowapi.cv/sign-up?aff=f5JX) |
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) |
@@ -38,4 +40,4 @@
 
 ## 说明
 
-本项目只是个人整理的邀请导航，不代表任何站点的官方立场，也不承诺站点长期在线或额度持续有效。
+本项目只是个人整理的公益中转站导航，不代表任何站点的官方立场，也不承诺站点长期在线或额度持续有效。
