@@ -25,9 +25,9 @@
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（模型：6.3a、6.2so、6.1so） |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) |
-| API 福利站（Apixu） | [点击注册](https://apixu.online/home) |
+| API 福利站（Apixu） | [点击注册](https://apixu.online/home)（模型：6.2sol） |
 | Hollow API | [点击注册](https://hollowapi.cv/sign-up?aff=f5JX) |
-| Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) |
+| Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF)（模型：DeepSeekv4.1） |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) |
 | FreeGG | [点击注册](https://freegg.app/sign-up?aff=5n8Y) |
 | Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) |
