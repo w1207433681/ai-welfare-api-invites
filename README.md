@@ -23,7 +23,7 @@
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) |
-| 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3) |
+| 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（模型：6.3a、6.2so、6.1so） |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) |
 | API 福利站（Apixu） | [点击注册](https://apixu.online/home) |
 | Hollow API | [点击注册](https://hollowapi.cv/sign-up?aff=f5JX) |
