@@ -1,31 +1,23 @@
 # 公益站 API 导航
 
-
 **更新日期：2026年12月31日**
 
-
 整理了自己在用的公益 / 福利站专属邀请通道，按需自取。
-
 
 > **本页收录的站点基本上都有注册奖励和每日签到、免费模型等免费额度，具体额度、签到方式和可用渠道以站内规则为准。**
 >
 > 不强制走我的邀请链接，但其中有一部分站点通过邀请链接注册会提供额外额度。
 
-
 ## 我的 TG 群组
-
 
 [@gongyizhan1](https://t.me/gongyizhan1)
 
-
 ## 注册入口
-
 
 | 站点 | 注册链接 |
 | --- | --- |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（需要进群组签到领额度，模型：6.3a、6.1s） |
 | AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度，模型：gpt全家桶） |
-| 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=ASUWS4AS6LTK)（模型：gpt6.3astra） |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) |
@@ -40,17 +32,14 @@
 | Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) |
 | 肖恩 AI | [点击注册](https://chaopai.org/register?code=ZHAWXQ) |
 | Vela AI | [点击注册](https://ai.velachat.top/register?aff=UDA2JWBX) |
-
+| 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=ASUWS4AS6LTK) |
 
 ## 使用提示
-
 
 1. 公益站额度与渠道随时可能调整，建议先注册主用 2～3 个，其余作为备用。
 2. 请勿多开账号或使用脚本刷号，按各站规则签到、试聊或进群领取额度。
 3. 注册前请确认站点公告、模型范围和额度有效期。
 
-
 ## 说明
-
 
 本项目只是个人整理的公益中转站导航，不代表任何站点的官方立场，也不承诺站点长期在线或额度持续有效。
