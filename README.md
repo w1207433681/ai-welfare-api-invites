@@ -14,7 +14,7 @@
 
 | 站点 | 注册链接 |
 | --- | --- |
-| KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) |
+| KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组 @gongyizhan1](https://t.me/+3Nwwq54aE083N2Y5) |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=ASUWS4AS6LTK) |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) |
