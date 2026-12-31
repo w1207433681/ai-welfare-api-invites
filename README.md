@@ -19,7 +19,7 @@
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | 6.3a、6.1s |
 | AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度） | gpt全家桶 |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt6.3a |
-| Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) | — |
+| Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（连续签到+20+30+40） | — |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | 6.3a、6.2so、6.1so |
@@ -33,7 +33,7 @@
 | 肖恩 AI | [点击注册](https://chaopai.org/register?code=ZHAWXQ) | — |
 | Vela AI | [点击注册](https://ai.velachat.top/register?aff=UDA2JWBX) | — |
 | LinkAI | [点击注册](https://token.cdn01.us/register?aff=T7PKRA78PS27)（注册赠送100刀 · 每日签到1～20刀 · 仅限 QQ 邮箱注册） | DeepSeek 1214 |
-| 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT) | — |
+| 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT)（每天300刀） | — |
 
 ## 使用提示
 
