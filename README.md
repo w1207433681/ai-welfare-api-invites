@@ -25,7 +25,7 @@
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | 6.3a、6.2so、6.1so |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — |
-| API 福利站（Apixu） | [点击注册](https://apixu.online/home) | 6.2sol |
+| API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | 6.2sol |
 | Hollow API | [点击注册](https://hollowapi.cv/sign-up?aff=f5JX) | — |
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | DeepSeekv4.1 |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) | — |
