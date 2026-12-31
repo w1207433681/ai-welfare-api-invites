@@ -37,7 +37,7 @@
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | DeepSeek 1214 |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) | — |
 | FreeGG | [点击注册](https://freegg.app/sign-up?aff=5n8Y) | — |
-| Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) | — |
+| Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) | — |DeepSeek 1214 丨
 | 肖恩 AI | [点击注册](https://chaopai.org/register?code=ZHAWXQ) | — |
 | Vela AI | [点击注册](https://ai.velachat.top/register?aff=UDA2JWBX) | — |
 | LinkAI | [点击注册](https://token.cdn01.us/register?aff=T7PKRA78PS27)（注册赠送100刀 · 每日签到1～20刀 · 仅限 QQ 邮箱注册） | DeepSeek 1214 |
