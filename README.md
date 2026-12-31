@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | 6.3a、6.1s |
 | AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度） | gpt全家桶 |
-| ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) | — |
+| ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt6.3a |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND) | — |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — |
