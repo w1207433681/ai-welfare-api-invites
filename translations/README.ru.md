@@ -14,19 +14,19 @@
 
 | Сайт | Регистрация | Модели | Проверено | Статус |
 | --- | --- | --- | --- | --- |
-| KEY RUO | [Регистрация](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [Группа Telegram](https://t.me/+3Nwwq54aE083N2Y5) ($1 000 кредитов за вступление в группу · $100 кредитов за ежедневную отметку) | 6.1s | 2027-01-01 | 🟢 Доступен |
-| AGI | [Регистрация](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [Группа Telegram](https://t.me/+BIzuBt3ExwxjMTMx) (для получения кредитов нужна отметка в группе · $100 кредитов ежедневно) | gpt全家桶 | 2027-01-01 | 🟢 Доступен |
+| KEY RUO | [Регистрация](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [Группа Telegram](https://t.me/+3Nwwq54aE083N2Y5) ($1 000 кредитов за вступление в группу · $100 кредитов за ежедневную отметку) | gpt-6.1-sol | 2027-01-01 | 🟢 Доступен |
+| AGI | [Регистрация](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [Группа Telegram](https://t.me/+BIzuBt3ExwxjMTMx) (для получения кредитов нужна отметка в группе · $100 кредитов ежедневно) | gpt-6.3-astra, gpt-6.2-sol | 2027-01-01 | 🟢 Доступен |
 | Xingchi Community | [Регистрация](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [Группа Telegram](https://t.me/xingchi66bot?start=inv_5302090441) ($300 кредитов ежедневно) | 6.1s | 2027-01-01 | 🟢 Доступен |
-| ChatflowsAI | [Регистрация](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) ($20 кредитов за ежедневную отметку) | gpt6.3a | 2027-01-01 | 🟢 Доступен |
-| Apifuli (AI Welfare) | [Регистрация](https://apifuli.com/register?aff=3HHLHP6ZT5ND) (последовательные отметки: +20, +30, +40) | — | 2027-01-01 | 🟢 Доступен |
+| ChatflowsAI | [Регистрация](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) ($20 кредитов за ежедневную отметку) | gpt-6.3-astra | 2027-01-01 | 🟢 Доступен |
+| Apifuli (AI Welfare) | [Регистрация](https://apifuli.com/register?aff=3HHLHP6ZT5ND) (последовательные отметки: +20, +30, +40) | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-01 | 🟢 Доступен |
 | Omniai | [Регистрация](https://sub.omniai.cc/register?aff=d363cc952231) ($200 кредитов за регистрацию по приглашению, затем еще $1 000 после их использования) | gpt-6.3-astra | 2027-01-01 | 🟢 Доступен |
 | OpenMinds | [Регистрация](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-01 | 🟢 Доступен |
 | JarvisAI | [Регистрация](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-01 | 🟢 Доступен |
-| Arcabox | [Регистрация](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 баллов за регистрацию по приглашению · 25 баллов за ежедневную отметку) | 6.3a, 6.2so, 6.1so | 2027-01-01 | 🟢 Доступен |
+| Arcabox | [Регистрация](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 баллов за регистрацию по приглашению · 25 баллов за ежедневную отметку) | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 Доступен |
 | TokenFuture | [Регистрация](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — | 2027-01-01 | 🟢 Доступен |
-| Apixu | [Регистрация](https://apixu.online/register?aff=JXXJ54JWSJFY) | 6.2sol | 2027-01-01 | 🟢 Доступен |
+| Apixu | [Регистрация](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 Доступен |
 | Hollow API | [Регистрация](https://hollowapi.cv/sign-up?aff=f5JX) | — | 2027-01-01 | 🟢 Доступен |
-| Agentied Free | [Регистрация](https://free.agentied.top/?aff=ttZF) | DeepSeekv4.1 | 2027-01-01 | 🟢 Доступен |
+| Agentied Free | [Регистрация](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 Доступен |
 | iMiss | [Регистрация](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 Доступен |
 | FreeGG | [Регистрация](https://freegg.app/sign-up?aff=5n8Y) | — | 2027-01-01 | 🟢 Доступен |
 | Agent Router | [Регистрация](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-01 | 🟢 Доступен |
