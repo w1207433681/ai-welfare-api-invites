@@ -14,6 +14,7 @@ A personal directory of community and low-cost API services.
 
 | Site | Registration | Models | Checked | Status |
 | --- | --- | --- | --- | --- |
+| Djbapi | [Register](https://djb.400djb.site/register#invite=YFLG2JPK72HC) ($0.50 signup credits · 0.001× billing multiplier · Passed fingerprint testing, with full model capability and very fast responses · Personal usage test of 1000w cost $0.30. Feel free to give it a try.) | GPT-6.3 | 2027-01-02 | 🟢 Online |
 | KEY RUO | [Register](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [Telegram group](https://t.me/+3Nwwq54aE083N2Y5) ($1,000 in credits for joining · $100 daily check-in credits) | gpt-6.1-sol | 2027-01-01 | 🟢 Online |
 | AGI | [Register](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [Telegram group](https://t.me/+BIzuBt3ExwxjMTMx) (join the group to check in for credits · $100 daily check-in credits) | gpt-6.3-astra, gpt-6.2-sol | 2027-01-01 | 🟢 Online |
 | Xingchi Community | [Register](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [Telegram group](https://t.me/xingchi66bot?start=inv_5302090441) ($300 daily quota) | 6.1s | 2027-01-01 | 🟢 Online |
@@ -34,7 +35,6 @@ A personal directory of community and low-cost API services.
 | Vela AI | [Register](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-01 | 🟢 Online |
 | LinkAI | [Register](https://token.cdn01.us/register?aff=T7PKRA78PS27) ($100 in signup credits · $1–$20 daily check-in credits · QQ email required) | DeepSeek 1214 | 2027-01-01 | 🟢 Online |
 | Krisphyn API | [Register](https://api.krisphyn.cc/sign-up?aff=hmFf)（100b daily） | gpt-6.3-astra | 2027-01-01 | 🟢 Online |
-| Djbapi | [Register](https://djb.400djb.site/register#invite=YFLG2JPK72HC) ($0.50 signup credits · 0.001× billing multiplier · Passed fingerprint testing, with full model capability and very fast responses · Personal usage test of 1000w cost $0.30. Feel free to give it a try.) | GPT-6.3 | 2027-01-02 | 🟢 Online |
 
 🟢 Reachable (HTTP 200–499) · 🔴 Unreachable or server error
 
