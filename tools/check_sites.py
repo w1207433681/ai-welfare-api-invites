@@ -16,8 +16,8 @@ README_URL = (
     "main/README.md"
 )
 TIMEOUT_SECONDS = 15
-REGISTRATION_LINK = re.compile(r"[点击注册]((https?://[^)]+))")
-TABLE_ROW = re.compile(r"^|s*([^|]+?)s*|(.+?)|s*([^|]+?)s*|$")
+REGISTRATION_LINK = re.compile(r"\[点击注册\]\((https?://[^)]+)\)")
+TABLE_ROW = re.compile(r"^\|\s*([^|]+?)\s*\|(.+?)\|\s*([^|]+?)\s*\|$")
 
 
 def read_readme() -> str:
