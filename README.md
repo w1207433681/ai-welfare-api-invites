@@ -35,7 +35,7 @@
 | Vela AI | [点击注册](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-01 | 🟢 开启 |
 | LinkAI | [点击注册](https://token.cdn01.us/register?aff=T7PKRA78PS27)（注册赠送100刀 · 每日签到1～20刀 · 仅限 QQ 邮箱注册） | DeepSeek 1214 | 2027-01-01 | 🟢 开启 |
 | Krisphyn API | [点击注册](https://api.krisphyn.cc/sign-up?aff=hmFf)（每天 100b） | gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
-| Djbapi | [点击注册](https://djb.400djb.site/register#invite=YFLG2JPK72HC)（注册赠送0.5刀 · 0.001倍率 · 过了指纹测试，不降智，速度很快 · 实测蹬了1000w，用了0.3刀。随便蹬蹬吧） | GPT-6.3 | 2027-01-02 | 🟢 开启 |
+| Djbapi | [点击注册](https://djb.400djb.site/register#invite=YFLG2JPK72HC)（注册赠送0.5刀 · 0.001倍率 · 过了指纹测试，不降智，速度很快缓存感人 · 实测蹬了1000w，用了0.3刀。随便蹬蹬吧） | GPT-6.3 | 2027-01-02 | 🟢 开启 |
 
 🟢 可访问（HTTP 200～499） · 🔴 未连通或服务器错误
 
