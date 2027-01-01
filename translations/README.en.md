@@ -5,8 +5,6 @@
 A personal directory of community and low-cost API services.
 
 > **Most listed sites offer signup rewards, daily check-ins, free models, or other free credits. Exact amounts and eligibility depend on each site's current rules.**
->
-> Using an invitation link is optional. Some sites provide extra credits when you sign up through one.
 
 ## My Telegram group
 
