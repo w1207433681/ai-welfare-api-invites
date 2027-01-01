@@ -48,3 +48,7 @@
 ## 说明
 
 本项目只是个人整理的公益中转站导航，不代表任何站点的官方立场，也不承诺站点长期在线或额度持续有效。
+
+---
+
+[简体中文](README.md) · [English](translations/README.en.md) · [Русский](translations/README.ru.md)
