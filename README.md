@@ -15,19 +15,19 @@
 
 | 站点 | 注册链接 | 模型 | 测活日期 | 状态 |
 | --- | --- | --- | --- | --- |
-| KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | 6.1s | 2027-01-01 | 🟢 开启 |
-| AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度 · 每日签到100刀） | gpt全家桶 | 2027-01-01 | 🟢 开启 |
+| KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | gpt-6.1-sol | 2027-01-01 | 🟢 开启 |
+| AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度 · 每日签到100刀） | gpt-6.3-astra, gpt-6.2-sol | 2027-01-01 | 🟢 开启 |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [TG 群组](https://t.me/xingchi66bot?start=inv_5302090441)（每天300刀） | 6.1s | 2027-01-01 | 🟢 开启 |
-| ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt6.3a | 2027-01-01 | 🟢 开启 |
-| Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（连续签到+20+30+40） | — | 2027-01-01 | 🟢 开启 |
+| ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
+| Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（连续签到+20+30+40） | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-01 | 🟢 开启 |
 | Omniai | [点击注册](https://sub.omniai.cc/register?aff=d363cc952231)（邀请注册200刀，用完再发1000刀） | gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-01 | 🟢 开启 |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-01 | 🟢 开启 |
-| 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | 6.3a、6.2so、6.1so | 2027-01-01 | 🟢 开启 |
+| 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — | 2027-01-01 | 🟢 开启 |
-| API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | 6.2sol | 2027-01-01 | 🟢 开启 |
+| API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 开启 |
 | Hollow API | [点击注册](https://hollowapi.cv/sign-up?aff=f5JX) | — | 2027-01-01 | 🟢 开启 |
-| Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | DeepSeekv4.1 | 2027-01-01 | 🟢 开启 |
+| Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 开启 |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 开启 |
 | FreeGG | [点击注册](https://freegg.app/sign-up?aff=5n8Y) | — | 2027-01-01 | 🟢 开启 |
 | Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-01 | 🟢 开启 |
