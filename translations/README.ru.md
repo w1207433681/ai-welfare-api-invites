@@ -33,6 +33,7 @@
 | Sean AI | [Регистрация](https://chaopai.org/register?code=ZHAWXQ) | — | 2027-01-01 | 🟢 Доступен |
 | Vela AI | [Регистрация](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-01 | 🟢 Доступен |
 | LinkAI | [Регистрация](https://token.cdn01.us/register?aff=T7PKRA78PS27) ($100 бонусных кредитов при регистрации · $1–$20 за ежедневную отметку · только почта QQ) | DeepSeek 1214 | 2027-01-01 | 🟢 Доступен |
+| Krisphyn API | [Регистрация](https://api.krisphyn.cc/sign-up?aff=hmFf)（100b ежедневно） | gpt-6.3-astra | — | 🟢 Используется (по сообщению пользователя) |
 
 🟢 Сайт отвечает (HTTP 200–499) · 🔴 Нет соединения или ошибка сервера
 
