@@ -1,5 +1,7 @@
 # 公益站 API 导航
 
+[简体中文](README.md) · [English](translations/README.en.md) · [Русский](translations/README.ru.md)
+
 整理了自己在用的公益 / 福利站专属邀请通道，按需自取。
 
 > **本页收录的站点基本上都有注册奖励和每日签到、免费模型等免费额度，具体额度、签到方式和可用渠道以站内规则为准。**
@@ -48,7 +50,3 @@
 ## 说明
 
 本项目只是个人整理的公益中转站导航，不代表任何站点的官方立场，也不承诺站点长期在线或额度持续有效。
-
----
-
-[简体中文](README.md) · [English](translations/README.en.md) · [Русский](translations/README.ru.md)
