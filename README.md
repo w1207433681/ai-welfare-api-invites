@@ -15,6 +15,7 @@
 
 | 站点 | 注册链接 | 模型 | 测活日期 | 状态 |
 | --- | --- | --- | --- | --- |
+| Djbapi | [点击注册](https://djb.400djb.site/register#invite=YFLG2JPK72HC)（注册赠送0.5刀 · 0.001倍率 · 过了指纹测试，不降智，速度很快缓存感人 · 实测蹬了1000w，用了0.3刀。随便蹬蹬吧） | GPT-6.3 | 2027-01-02 | 🟢 开启 |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | gpt-6.1-sol | 2027-01-01 | 🟢 开启 |
 | AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度 · 每日签到100刀） | gpt-6.3-astra, gpt-6.2-sol | 2027-01-01 | 🟢 开启 |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [TG 群组](https://t.me/xingchi66bot?start=inv_5302090441)（每天300刀） | 6.1s | 2027-01-01 | 🟢 开启 |
@@ -35,7 +36,6 @@
 | Vela AI | [点击注册](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-01 | 🟢 开启 |
 | LinkAI | [点击注册](https://token.cdn01.us/register?aff=T7PKRA78PS27)（注册赠送100刀 · 每日签到1～20刀 · 仅限 QQ 邮箱注册） | DeepSeek 1214 | 2027-01-01 | 🟢 开启 |
 | Krisphyn API | [点击注册](https://api.krisphyn.cc/sign-up?aff=hmFf)（每天 100b） | gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
-| Djbapi | [点击注册](https://djb.400djb.site/register#invite=YFLG2JPK72HC)（注册赠送0.5刀 · 0.001倍率 · 过了指纹测试，不降智，速度很快缓存感人 · 实测蹬了1000w，用了0.3刀。随便蹬蹬吧） | GPT-6.3 | 2027-01-02 | 🟢 开启 |
 
 🟢 可访问（HTTP 200～499） · 🔴 未连通或服务器错误
 
