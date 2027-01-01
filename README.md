@@ -21,7 +21,7 @@
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [TG 群组](https://t.me/xingchi66bot?start=inv_5302090441)（每天300刀） | 6.1s |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt6.3a |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（连续签到+20+30+40） | — |
-| Omniai | [点击注册](https://sub.omniai.cc/register?aff=d363cc952231) | gpt-6.3-astra |
+| Omniai | [点击注册](https://sub.omniai.cc/register?aff=d363cc952231)（邀请注册200刀，用完再发1000刀） | gpt-6.3-astra |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | 6.3a、6.2so、6.1so |
