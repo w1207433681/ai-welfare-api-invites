@@ -27,10 +27,8 @@
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — | 2027-01-01 | 🟢 开启 |
 | API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 开启 |
-| Hollow API | [点击注册](https://hollowapi.cv/sign-up?aff=f5JX) | — | 2027-01-01 | 🟢 开启 |
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 开启 |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 开启 |
-| FreeGG | [点击注册](https://freegg.app/sign-up?aff=5n8Y) | — | 2027-01-01 | 🟢 开启 |
 | Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-01 | 🟢 开启 |
 | 肖恩 AI | [点击注册](https://chaopai.org/register?code=ZHAWXQ) | — | 2027-01-01 | 🟢 开启 |
 | Vela AI | [点击注册](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-01 | 🟢 开启 |
