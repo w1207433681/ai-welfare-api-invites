@@ -24,8 +24,8 @@
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（连续签到+20+30+40） | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-02 | 🟢 开启 |
 | Omniai | [点击注册](https://sub.omniai.cc/register?aff=d363cc952231)（邀请注册200刀，用完再发1000刀） | gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
-| OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-02 | 🟢 开启 |
-| JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-02 | 🟢 开启 |
+| OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX)（暂未开放） | — | 2027-01-02 | 🟢 开启 |
+| JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3)（暂未开放） | — | 2027-01-02 | 🟢 开启 |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | gpt-6.2-sol, gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA)（额度少，gpt降智，应急用） | glm5.4, minimax-m4 | 2027-01-02 | 🟢 开启 |
 | API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-02 | 🟢 开启 |
