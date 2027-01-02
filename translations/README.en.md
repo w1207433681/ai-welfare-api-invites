@@ -26,10 +26,8 @@ A personal directory of community and low-cost API services.
 | Arcabox | [Register](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 points for invite signup · 25 points daily check-in) | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 Online |
 | TokenFuture | [Register](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — | 2027-01-01 | 🟢 Online |
 | Apixu | [Register](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 Online |
-| Hollow API | [Register](https://hollowapi.cv/sign-up?aff=f5JX) | — | 2027-01-01 | 🟢 Online |
 | Agentied Free | [Register](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 Online |
 | iMiss | [Register](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 Online |
-| FreeGG | [Register](https://freegg.app/sign-up?aff=5n8Y) | — | 2027-01-01 | 🟢 Online |
 | Agent Router | [Register](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-01 | 🟢 Online |
 | Sean AI | [Register](https://chaopai.org/register?code=ZHAWXQ) | — | 2027-01-01 | 🟢 Online |
 | Vela AI | [Register](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-01 | 🟢 Online |
