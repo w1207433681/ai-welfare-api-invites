@@ -24,7 +24,7 @@ A personal directory of community and low-cost API services.
 | OpenMinds | [Register](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-01 | 🟢 Online |
 | JarvisAI | [Register](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-01 | 🟢 Online |
 | Arcabox | [Register](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 points for invite signup · 25 points daily check-in) | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 Online |
-| TokenFuture | [Register](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — | 2027-01-01 | 🟢 Online |
+| TokenFuture | [Register](https://tokenfuture.si/register?aff=9STC7VKMMPBA) (Limited credits, reduced GPT capability, for emergency use) | glm5.4 | 2027-01-01 | 🟢 Online |
 | Apixu | [Register](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 Online |
 | Agentied Free | [Register](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 Online |
 | iMiss | [Register](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 Online |
