@@ -33,7 +33,7 @@
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-02 | 🟢 开启 |
 | Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-02 | 🟢 开启 |
 | LinkAI | [点击注册](https://token.cdn01.us/register?aff=T7PKRA78PS27)（注册赠送100刀 · 每日签到1～20刀 · 仅限 QQ 邮箱注册） | DeepSeek 1214 | 2027-01-02 | 🟢 开启 |
-| Krisphyn API | [点击注册](https://api.krisphyn.cc/sign-up?aff=hmFf)（每天 100b） | deepseek | 2027-01-02 | 🟢 开启 |
+| Krisphyn API | [点击注册](https://api.krisphyn.cc/sign-up?aff=hmFf)（每天 100b） | deepseek gpt-6.2sol | 2027-01-02 | 🟢 开启 |
 
 🟢 可访问（HTTP 200～499） · 🔴 未连通或服务器错误
 
