@@ -23,8 +23,8 @@
 | ChatflowsAI | [Регистрация](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) ($20 кредитов за ежедневную отметку) | gpt-6.3-astra | 2027-01-02 | 🟢 Доступен |
 | Apifuli (AI Welfare) | [Регистрация](https://apifuli.com/register?aff=3HHLHP6ZT5ND) (последовательные отметки: +20, +30, +40) | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-02 | 🟢 Доступен |
 | Omniai | [Регистрация](https://sub.omniai.cc/register?aff=d363cc952231) ($200 кредитов за регистрацию по приглашению, затем еще $1 000 после их использования) | gpt-6.3-astra | 2027-01-02 | 🟢 Доступен |
-| OpenMinds | [Регистрация](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-02 | 🟢 Доступен |
-| JarvisAI | [Регистрация](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-02 | 🟢 Доступен |
+| OpenMinds | [Регистрация](https://openminds.one/register?aff=RW9Y5Q6B4GCX) (Пока не открыт) | — | 2027-01-02 | 🟢 Доступен |
+| JarvisAI | [Регистрация](https://jarvisai.to/register?aff=ESFMDK64GNW3) (Пока не открыт) | — | 2027-01-02 | 🟢 Доступен |
 | Arcabox | [Регистрация](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 баллов за регистрацию по приглашению · 25 баллов за ежедневную отметку) | gpt-6.2-sol, gpt-6.3-astra | 2027-01-02 | 🟢 Доступен |
 | TokenFuture | [Регистрация](https://tokenfuture.si/register?aff=9STC7VKMMPBA) (Мало кредитов, сниженные возможности GPT, для экстренного использования) | glm5.4, minimax-m4 | 2027-01-02 | 🟢 Доступен |
 | Apixu | [Регистрация](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-02 | 🟢 Доступен |
