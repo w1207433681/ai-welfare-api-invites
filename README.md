@@ -25,7 +25,7 @@
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-01 | 🟢 开启 |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-01 | 🟢 开启 |
 | 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 开启 |
-| TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA)（额度少，gpt降智，应急用） | glm5.4 | 2027-01-01 | 🟢 开启 |
+| TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA)（额度少，gpt降智，应急用） | glm5.4, minimax-m4 | 2027-01-01 | 🟢 开启 |
 | API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 开启 |
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 开启 |
 | iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 开启 |
