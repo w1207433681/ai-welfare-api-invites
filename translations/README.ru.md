@@ -24,7 +24,7 @@
 | OpenMinds | [Регистрация](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-01 | 🟢 Доступен |
 | JarvisAI | [Регистрация](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-01 | 🟢 Доступен |
 | Arcabox | [Регистрация](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 баллов за регистрацию по приглашению · 25 баллов за ежедневную отметку) | gpt-6.2-sol, gpt-6.3-astra | 2027-01-01 | 🟢 Доступен |
-| TokenFuture | [Регистрация](https://tokenfuture.si/register?aff=9STC7VKMMPBA) | — | 2027-01-01 | 🟢 Доступен |
+| TokenFuture | [Регистрация](https://tokenfuture.si/register?aff=9STC7VKMMPBA) (Мало кредитов, сниженные возможности GPT, для экстренного использования) | glm5.4 | 2027-01-01 | 🟢 Доступен |
 | Apixu | [Регистрация](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-01 | 🟢 Доступен |
 | Agentied Free | [Регистрация](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-01 | 🟢 Доступен |
 | iMiss | [Регистрация](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-01 | 🟢 Доступен |
