@@ -16,6 +16,7 @@ A personal directory of community and low-cost API services.
 
 | Site | Registration | Models | Checked | Status |
 | --- | --- | --- | --- | --- |
+| zuiquangpt | [Register](https://zuiquangpt.top/sign-up?aff=J8jA)（$20 signup credits · random daily check-in） | gpt-6.3 | 2027-01-02 | 🟢 Online |
 | pirten | [Register](https://free.pirten.com/)（Requires a programming project） | GPT-6.3 Astra | 2027-01-02 | 🟢 Online |
 | Djbapi | [Register](https://djb.400djb.site/register#invite=YFLG2JPK72HC) ($0.50 signup credits · 0.001× billing multiplier · Passed fingerprint testing, with full model capability and very fast responses · Personal usage test of 1000w cost $0.30. Feel free to give it a try.) | GPT-6.3 | 2027-01-02 | 🟢 Online |
 | KEY RUO | [Register](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [Telegram group](https://t.me/+3Nwwq54aE083N2Y5) ($1,000 in credits for joining · $100 daily check-in credits) | gpt-6.1-sol | 2027-01-02 | 🟢 Online |
