@@ -34,6 +34,7 @@ A personal directory of community and low-cost API services.
 | Agent Router | [Register](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-02 | 🟢 Online |
 | LinkAI | [Register](https://token.cdn01.us/register?aff=T7PKRA78PS27) ($100 in signup credits · $1–$20 daily check-in credits · QQ email required) | DeepSeek 1214 | 2027-01-02 | 🟢 Online |
 | Krisphyn API | [Register](https://api.krisphyn.cc/sign-up?aff=hmFf)（100b daily） | gpt-6.3-astra | 2027-01-02 | 🟢 Online |
+| zuiquangpt | [Register](https://zuiquangpt.top/sign-up?aff=J8jA) (Tested slower response, not recommended · $20 signup credits · random daily check-in) | gpt-6.3 | 2027-01-02 | 🟢 Online |
 
 🟢 Reachable (HTTP 200–499) · 🔴 Unreachable or server error
 
