@@ -31,8 +31,6 @@
 | Agentied Free | [Регистрация](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-02 | 🟢 Доступен |
 | iMiss | [Регистрация](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-02 | 🟢 Доступен |
 | Agent Router | [Регистрация](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-02 | 🟢 Доступен |
-| Sean AI | [Регистрация](https://chaopai.org/register?code=ZHAWXQ) (Только для чата) | — | 2027-01-02 | 🟢 Доступен |
-| Vela AI | [Регистрация](https://ai.velachat.top/register?aff=UDA2JWBX) | — | 2027-01-02 | 🟢 Доступен |
 | LinkAI | [Регистрация](https://token.cdn01.us/register?aff=T7PKRA78PS27) ($100 бонусных кредитов при регистрации · $1–$20 за ежедневную отметку · только почта QQ) | DeepSeek 1214 | 2027-01-02 | 🟢 Доступен |
 | Krisphyn API | [Регистрация](https://api.krisphyn.cc/sign-up?aff=hmFf)（100b ежедневно） | gpt-6.3-astra | 2027-01-02 | 🟢 Доступен |
 
