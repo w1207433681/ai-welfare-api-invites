@@ -17,7 +17,6 @@
 
 | 站点 | 注册链接 | 模型 | 测活日期 | 状态 |
 | --- | --- | --- | --- | --- |
-| zuiquangpt | [点击注册](https://zuiquangpt.top/sign-up?aff=J8jA)（注册送20刀 · 每日签到随机） | gpt-6.3 | 2027-01-02 | 🟢 开启 |
 | pirten | [点击注册](https://free.pirten.com/)（需要编程类项目） | GPT-6.3 Astra | 2027-01-02 | 🟢 开启 |
 | Djbapi | [点击注册](https://djb.400djb.site/register#invite=YFLG2JPK72HC)（注册赠送0.5刀 · 0.001倍率 · 过了指纹测试，不降智，速度很快 · 1.2号实测蹬了2000w，用了0.25刀。随便蹬蹬吧） | GPT-6.3 | 2027-01-02 | 🟢 开启 |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | gpt-6.1-sol | 2027-01-02 | 🟢 开启 |
