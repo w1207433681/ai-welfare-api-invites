@@ -23,8 +23,8 @@ A personal directory of community and low-cost API services.
 | ChatflowsAI | [Register](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF) ($20 daily check-in credits) | gpt-6.3-astra | 2027-01-02 | 🟢 Online |
 | Apifuli (AI Welfare) | [Register](https://apifuli.com/register?aff=3HHLHP6ZT5ND) (consecutive check-ins: +20, +30, +40) | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-02 | 🟢 Online |
 | Omniai | [Register](https://sub.omniai.cc/register?aff=d363cc952231) ($200 in signup credits, then another $1,000 after they are used) | gpt-6.3-astra | 2027-01-02 | 🟢 Online |
-| OpenMinds | [Register](https://openminds.one/register?aff=RW9Y5Q6B4GCX) | — | 2027-01-02 | 🟢 Online |
-| JarvisAI | [Register](https://jarvisai.to/register?aff=ESFMDK64GNW3) | — | 2027-01-02 | 🟢 Online |
+| OpenMinds | [Register](https://openminds.one/register?aff=RW9Y5Q6B4GCX) (Not yet open) | — | 2027-01-02 | 🟢 Online |
+| JarvisAI | [Register](https://jarvisai.to/register?aff=ESFMDK64GNW3) (Not yet open) | — | 2027-01-02 | 🟢 Online |
 | Arcabox | [Register](https://arcabox.org/register?aff=6DL3EM7JVFE3) (75 points for invite signup · 25 points daily check-in) | gpt-6.2-sol, gpt-6.3-astra | 2027-01-02 | 🟢 Online |
 | TokenFuture | [Register](https://tokenfuture.si/register?aff=9STC7VKMMPBA) (Limited credits, reduced GPT capability, for emergency use) | glm5.4, minimax-m4 | 2027-01-02 | 🟢 Online |
 | Apixu | [Register](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-02 | 🟢 Online |
