@@ -13,8 +13,8 @@
 
 [@gongyizhan1](https://t.me/gongyizhan1)
 
-## 注册入口
-
+## 注册入口（后面的模型是我实测能用的模型，不是可以直接填的模型，具体模型名称看各站规则）
+                         
 | 站点 | 注册链接 | 模型 | 测活日期 | 状态 |
 | --- | --- | --- | --- | --- |
 | pirten | [点击注册](https://free.pirten.com/)（需要编程类项目） | GPT-6.3 Astra | 2027-01-02 | 🟢 开启 |
@@ -23,7 +23,7 @@
 | AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度 · 每日签到100刀） | gpt-6.3-astra, gpt-6.2-sol | 2027-01-02 | 🟢 开启 |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [TG 群组](https://t.me/xingchi66bot?start=inv_5302090441)（每天300刀） | 6.1s | 2027-01-02 | 🟢 开启 |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
-| Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（连续签到+20+30+40） | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-02 | 🟢 开启 |
+| Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（注册50刀 连续签到+20+30+40） | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-02 | 🟢 开启 |
 | Omniai | [点击注册](https://sub.omniai.cc/register?aff=d363cc952231)（邀请注册200刀，用完再发1000刀） | gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX)（暂未开放） | — | 2027-01-02 | 🟢 开启 |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3)（暂未开放） | — | 2027-01-02 | 🟢 开启 |
