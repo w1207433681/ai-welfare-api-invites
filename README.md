@@ -30,7 +30,6 @@
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA)（额度少，gpt降智，应急用） | glm5.4, minimax-m4 | 2027-01-02 | 🟢 开启 |
 | API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-02 | 🟢 开启 |
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-02 | 🟢 开启 |
-| iMiss | [点击注册](https://imiss.site/sign-up?aff=W9Ja) | — | 2027-01-02 | 🟢 开启 |
 | Agent Router | [点击注册](https://agentrouter.org/register?aff=487I) | DeepSeek 1214 | 2027-01-02 | 🟢 开启 |
 | LinkAI | [点击注册](https://token.cdn01.us/register?aff=T7PKRA78PS27)（注册赠送100刀 · 每日签到1～20刀 · 仅限 QQ 邮箱注册） | DeepSeek 1214 | 2027-01-02 | 🟢 开启 |
 | Krisphyn API | [点击注册](https://api.krisphyn.cc/sign-up?aff=hmFf)（每天 100b） | deepseek | 2027-01-02 | 🟢 开启 |
