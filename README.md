@@ -20,14 +20,14 @@
 | pirten | [点击注册](https://free.pirten.com/)（需要编程类项目） | GPT-6.3 Astra | 2027-01-02 | 🟢 开启 |
 | Djbapi | [点击注册](https://djb.400djb.site/register#invite=YFLG2JPK72HC)（注册赠送0.5刀 · 0.001倍率 · 过了指纹测试，不降智，速度很快 · 1.2号实测蹬了2000w，用了0.25刀。随便蹬蹬吧） | GPT-6.3 | 2027-01-02 | 🟢 开启 |
 | KEY RUO | [点击注册](https://api.keyruo.com/register?aff=JYK6K2KZPTG6) · [TG 群组](https://t.me/+3Nwwq54aE083N2Y5)（进群1000刀 · 每日签到100刀） | gpt-6.1-sol | 2027-01-02 | 🟢 开启 |
-| AGI | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度 · 每日签到100刀） | gpt-6.3-astra, gpt-6.2-sol | 2027-01-02 | 🟢 开启 |
+| dudu | [点击注册](https://api.duduplus.cv/register?aff=KCFRZGEKZFR7) · [TG 群组](https://t.me/+BIzuBt3ExwxjMTMx)（需要进群组签到领额度 · 每日签到100刀） | gpt-6.3-astra（降智）, gpt-6.2-sol | 2027-01-02 | 🟢 开启 |
 | 星驰公益站 | [点击注册](https://xingchiapi.com/register?aff=L89HDB3T9NUT) · [TG 群组](https://t.me/xingchi66bot?start=inv_5302090441)（每天300刀） | 6.1s | 2027-01-02 | 🟢 开启 |
 | ChatflowsAI | [点击注册](https://ai.chatflowsai.com/register?aff=E2TQP7HGKENF)（每日签到20刀） | gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
 | Apifuli（AI 福利站） | [点击注册](https://apifuli.com/register?aff=3HHLHP6ZT5ND)（注册50刀 连续签到+20+30+40） | gpt-6.3-astra, gpt-6.2-sol, gpt-6.2-astra | 2027-01-02 | 🟢 开启 |
 | Omniai | [点击注册](https://sub.omniai.cc/register?aff=d363cc952231)（邀请注册200刀，用完再发1000刀） | gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
 | OpenMinds | [点击注册](https://openminds.one/register?aff=RW9Y5Q6B4GCX)（暂未开放） | — | 2027-01-02 | 🟢 开启 |
 | JarvisAI | [点击注册](https://jarvisai.to/register?aff=ESFMDK64GNW3)（暂未开放） | — | 2027-01-02 | 🟢 开启 |
-| 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | gpt-6.2-sol, gpt-6.3-astra | 2027-01-02 | 🟢 开启 |
+| 方舟 AI（Arcabox） | [点击注册](https://arcabox.org/register?aff=6DL3EM7JVFE3)（邀请注册75积分 · 每日签到25积分） | gpt-6.2-sol, gpt-6.3-astra（降智） | 2027-01-02 | 🟢 开启 |
 | TokenFuture | [点击注册](https://tokenfuture.si/register?aff=9STC7VKMMPBA)（额度少，gpt降智，应急用） | glm5.4, minimax-m4 | 2027-01-02 | 🟢 开启 |
 | API 福利站（Apixu） | [点击注册](https://apixu.online/register?aff=JXXJ54JWSJFY) | gpt-6.2-sol | 2027-01-02 | 🟢 开启 |
 | Agentied Free | [点击注册](https://free.agentied.top/?aff=ttZF) | deepseek-v4.1-flash-1214 | 2027-01-02 | 🟢 开启 |
